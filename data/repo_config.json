@@ -1,0 +1,21 @@
+{
+  "repo_key": "automation",
+  "owner": "RosenFFF",
+  "repo_name": "awesome-ai-automation-workflows",
+  "repo_url": "https://github.com/RosenFFF/awesome-ai-automation-workflows",
+  "pages_url": "https://rosenfff.github.io/awesome-ai-automation-workflows/",
+  "title": "Awesome AI Automation Workflows & RPA Playbook",
+  "subtitle": "AI 企业级自动化工作流与 RPA 模板全景库：n8n、Dify、Coze、浏览器 RPA、客服/财务/HR 自动化、MCP 生态与商业代部署变现",
+  "github_description": "AI 企业级自动化工作流与 RPA 模板全景库：n8n / Dify / Coze / Browser RPA / 销售客服财税自动化 / MCP 组合与商业交付指南（含交互式可视化门户与定时更新）",
+  "topics": [
+    "n8n",
+    "dify",
+    "ai-automation",
+    "rpa",
+    "workflow-templates",
+    "mcp",
+    "ai-agents",
+    "awesome-list"
+  ],
+  "overview_mermaid": "flowchart LR\n    T[\"触发源与采集层<br>Webhook / 定时 / 智能爬虫\"] --> O[\"编排引擎核心<br>n8n / Dify / Coze / RPA\"] --> B[\"业务自动化场景<br>销售 / 客服 / 财务 / HR / 监控\"] --> M[\"私有化部署与商业变现<br>模板包 / 企业代部署 / AAA\"]"
+}

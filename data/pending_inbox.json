@@ -1,0 +1,27 @@
+{
+  "last_scan_at": "2026-12-29T03:51:51Z",
+  "reserved_slots": [
+    {
+      "slot_id": "AUTO-01",
+      "category": "n8n-ecosystem",
+      "topic": "2026+ AI Agent 原生 n8n 多智能体协同模板包",
+      "status": "待补充",
+      "notes": "持续追踪高转化可一键导入的行业 JSON 模板"
+    },
+    {
+      "slot_id": "AUTO-02",
+      "category": "browser-rpa-gui",
+      "topic": "零选择器视觉 GUI RPA（跨桌面与浏览器无脆弱定位）",
+      "status": "待补充",
+      "notes": "跟踪下一代 Computer-Use 自动化执行器"
+    },
+    {
+      "slot_id": "AUTO-03",
+      "category": "commercial-packaging",
+      "topic": "企业自动化交付报价表、需求访谈清单与 SLA 合同模板",
+      "status": "待补充",
+      "notes": "预留真实接单复盘与 ROI 测算案例"
+    }
+  ],
+  "auto_discovered": []
+}

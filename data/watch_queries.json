@@ -1,0 +1,22 @@
+[
+  {
+    "label": "n8n & Workflow Templates",
+    "query": "n8n workflows OR awesome-n8n OR n8n mcp stars:>100 pushed:>2025-06-01",
+    "target_category": "n8n-ecosystem"
+  },
+  {
+    "label": "AI Browser & GUI RPA",
+    "query": "browser use OR gui agent rpa automation stars:>200 pushed:>2025-06-01",
+    "target_category": "browser-rpa-gui"
+  },
+  {
+    "label": "Dify / Coze Workflows",
+    "query": "dify workflow OR coze workflow template stars:>100 pushed:>2025-06-01",
+    "target_category": "dify-coze-platforms"
+  },
+  {
+    "label": "MCP Automation Servers",
+    "query": "mcp server automation crm slack notion stars:>150 pushed:>2025-06-01",
+    "target_category": "mcp-automation-hub"
+  }
+]
